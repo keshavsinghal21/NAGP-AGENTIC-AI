@@ -1,0 +1,27 @@
+[
+  {
+    "guest_id": "G001",
+    "name": "Amit",
+    "room": "204"
+  },
+  {
+    "guest_id": "G002",
+    "name": "Priya",
+    "room": "208"
+  },
+  {
+    "guest_id": "G003",
+    "name": "Rahul",
+    "room": "305"
+  },
+  {
+    "guest_id": "G004",
+    "name": "Neha",
+    "room": "310"
+  },
+  {
+    "guest_id": "G005",
+    "name": "Karan",
+    "room": "401"
+  }
+]

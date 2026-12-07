@@ -1,0 +1,46 @@
+[
+    {
+        "order_id": "ORD001",
+        "guest_id": "G003",
+        "room": "305",
+        "item_name": "Veg Sandwich",
+        "quantity": 1,
+        "unit_price": 80,
+        "total_price": 80,
+        "status": "placed",
+        "created_at": "2026-12-07T14:59:25"
+    },
+    {
+        "order_id": "ORD002",
+        "guest_id": "G003",
+        "room": "305",
+        "item_name": "Coffee",
+        "quantity": 1,
+        "unit_price": 40,
+        "total_price": 40,
+        "status": "placed",
+        "created_at": "2026-12-07T14:59:25"
+    },
+    {
+        "order_id": "ORD003",
+        "guest_id": "G003",
+        "room": "305",
+        "item_name": "Veg Sandwich",
+        "quantity": 1,
+        "unit_price": 80,
+        "total_price": 80,
+        "status": "placed",
+        "created_at": "2026-12-07T15:55:20"
+    },
+    {
+        "order_id": "ORD004",
+        "guest_id": "G003",
+        "room": "305",
+        "item_name": "Coffee",
+        "quantity": 1,
+        "unit_price": 40,
+        "total_price": 40,
+        "status": "placed",
+        "created_at": "2026-12-07T15:55:20"
+    }
+]

@@ -1,0 +1,14 @@
+{
+  "breakfast": {
+    "opening_time": "07:00",
+    "closing_time": "10:30"
+  },
+  "lunch": {
+    "opening_time": "12:00",
+    "closing_time": "15:00"
+  },
+  "dinner": {
+    "opening_time": "18:00",
+    "closing_time": "22:00"
+  }
+}

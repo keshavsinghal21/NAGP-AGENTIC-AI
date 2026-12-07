@@ -1,0 +1,10 @@
+[
+    {
+        "request_id": "REQ-B1A5AE6E",
+        "guest_id": "G003",
+        "room": "305",
+        "action": "check_out",
+        "requested_datetime": "2026-12-08 07:00",
+        "status": "approved"
+    }
+]

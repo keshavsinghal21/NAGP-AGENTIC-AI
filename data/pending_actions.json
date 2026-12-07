@@ -1,0 +1,57 @@
+[
+    {
+        "request_id": "REQ-571B78DC",
+        "guest_id": "G003",
+        "room": "305",
+        "action_type": "food_order",
+        "details": {
+            "items": [
+                {
+                    "item_name": "Veg Sandwich",
+                    "quantity": 1
+                },
+                {
+                    "item_name": "Coffee",
+                    "quantity": 1
+                }
+            ]
+        },
+        "status": "approved",
+        "created_at": "2026-12-07T14:59:24",
+        "approved_at": "2026-12-07T14:59:25"
+    },
+    {
+        "request_id": "REQ-C33EBC63",
+        "guest_id": "G003",
+        "room": "305",
+        "action_type": "food_order",
+        "details": {
+            "items": [
+                {
+                    "item_name": "Veg Sandwich",
+                    "quantity": 1
+                },
+                {
+                    "item_name": "Coffee",
+                    "quantity": 1
+                }
+            ]
+        },
+        "status": "approved",
+        "created_at": "2026-12-07T15:55:20",
+        "approved_at": "2026-12-07T15:55:20"
+    },
+    {
+        "request_id": "REQ-B1A5AE6E",
+        "guest_id": "G003",
+        "room": "305",
+        "action_type": "booking",
+        "details": {
+            "action": "check_out",
+            "requested_datetime": "2026-12-08 07:00"
+        },
+        "status": "approved",
+        "created_at": "2026-12-07T15:55:50",
+        "approved_at": "2026-12-07T15:55:51"
+    }
+]

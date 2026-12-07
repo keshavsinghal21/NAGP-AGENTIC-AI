@@ -1,0 +1,58 @@
+[
+    {
+        "item_id": "M001",
+        "name": "Veg Sandwich",
+        "price": 80,
+        "allergens": [],
+        "stock": 8
+    },
+    {
+        "item_id": "M002",
+        "name": "Coffee",
+        "price": 40,
+        "allergens": [],
+        "stock": 13
+    },
+    {
+        "item_id": "M003",
+        "name": "Peanut Butter Toast",
+        "price": 60,
+        "allergens": [
+            "peanuts"
+        ],
+        "stock": 5
+    },
+    {
+        "item_id": "M004",
+        "name": "Cheese Sandwich",
+        "price": 100,
+        "allergens": [
+            "milk",
+            "gluten"
+        ],
+        "stock": 8
+    },
+    {
+        "item_id": "M005",
+        "name": "Fresh Juice",
+        "price": 70,
+        "allergens": [],
+        "stock": 0
+    },
+    {
+        "item_id": "M006",
+        "name": "Veg Burger",
+        "price": 120,
+        "allergens": [
+            "gluten"
+        ],
+        "stock": 6
+    },
+    {
+        "item_id": "M007",
+        "name": "Tea",
+        "price": 30,
+        "allergens": [],
+        "stock": 20
+    }
+]

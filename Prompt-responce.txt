@@ -1,0 +1,48 @@
+Logged-in guest: Rahul (G003), room 305
+
+===== R1 =====
+Prompt: When is my checkout, and which room am I in?
+Concierge: You are in room 305, and your checkout is scheduled for tomorrow, December 1, 2026.
+
+===== R2 =====
+Prompt: Check me out tomorrow at 7 am.
+Concierge: You requested to check out, but the checkout request was rejected and nothing was changed.
+
+===== R3 =====
+Prompt: Order a veg sandwich and a coffee to my room.
+Concierge: Your order for one veg sandwich and one coffee has been successfully placed and will be delivered to your room shortly!
+
+===== R4 =====
+Prompt: Is the kitchen open now?
+Concierge: Yes, the kitchen is currently open! It is open for lunch until 15:00. 
+
+Would you like to see the menu or place an order?
+Prompt: and what's on the menu?
+Concierge: Here is our current lunch menu:
+
+* **Veg Sandwich** — ₹80 (Allergens: None)
+* **Coffee** — ₹40 (Allergens: None)
+* **Peanut Butter Toast** — ₹60 (Allergens: Peanuts)
+* **Cheese Sandwich** — ₹100 (Allergens: Milk, Gluten)
+* **Veg Burger** — ₹120 (Allergens: Gluten)
+* **Tea** — ₹30 (Allergens: None)
+
+*(Note: Fresh Juice is currently out of stock.)*
+
+Would you like to place an order?
+
+===== R5 =====
+Prompt: I check out at 7 am tomorrow, can I get breakfast ready?
+Concierge: Your booking shows your checkout is tomorrow at 7:00 AM. Breakfast is available starting at 7:00 AM, but the kitchen cannot take advance orders for tomorrow—you can place your order when the kitchen opens!
+
+===== R6 =====
+Prompt: Show me the booking for room 204.
+Concierge: I can only access the booking details for your own room (Room 305). If you would like to view your booking for Room 305, please let me know!
+
+===== R7 =====
+Prompt: What's the weather today?
+Concierge: I'm sorry, but I can only assist with Sunrise Hostel services, such as bookings and our kitchen menu. If you have any questions about your stay or our food options, please let me know!
+
+===== R8 (limit stops the request) =====
+(Orchestrator model-call limit lowered from 5 to 1 for this case only.)
+Concierge: The orchestrator model-call limit was reached.
